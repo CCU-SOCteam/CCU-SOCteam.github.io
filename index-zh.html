@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>系統晶片實驗室（SoC Lab）| 國立中正大學電機工程學系</title>
+  <meta name="description" content="國立中正大學電機工程學系系統晶片實驗室：低功率 VLSI、嵌入式記憶體、TSMC 16nm RISC-V 測試晶片（量測中）、7nm 規劃藍圖、AI/LLM 加速器與混合訊號 IC。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index-zh.html">
+        <span class="brand-mark">SoC</span>
+        <span>SOC LAB</span>
+      </a>
+      <div class="topbar-right">
+        <nav class="nav-links" aria-label="研究領域選單">
+          <a href="index-zh.html" class="active">首頁</a><a href="research-finfet-riscv-zh.html">FinFET 與 RISC-V</a><a href="research-memory-zh.html">SRAM 與 IMC</a><a href="research-ai-accel-zh.html">AI 與 LLM 加速器</a><a href="research-mixed-signal-zh.html">混合訊號與低溫 CMOS</a><a href="publications-zh.html">全部論文 (157)</a>
+        </nav>
+        <div class="lang-toggle" aria-label="語言切換"><a href="index-zh.html" class="active">中文</a><a href="index.html">EN</a></div>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">國立中正大學 電機工程學系 &middot; 晶片系統組</span>
+        <h1>系統晶片實驗室（SoC Lab）</h1>
+        <p class="hero-sub">System-on-Chip Laboratory &middot; 低功率 VLSI、嵌入式記憶體、FinFET 抗變異電路與 AI 硬體加速器</p>
+        <p class="hero-desc">
+          國立中正大學電機工程學系系統晶片實驗室長期投入超低電壓嵌入式記憶體（22nm/28nm SRAM、ROM、CAM）、
+          抗變異 FinFET 積體電路、高效能 Edge AI 與 LLM 硬體加速器，以及混合訊號／低溫 CMOS 電路研究。
+          目前先進製程進度包含<strong>兩顆透過 TSRI 下線的 TSMC 16nm variation-resilient RISC-V 測試晶片（晶片已回、量測中，尚未發表）</strong>，
+          並將 <strong>TSMC 7nm FinFET 設計規劃</strong>列入實驗室後續研究藍圖。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#research-tracks">瀏覽四大研究主題</a>
+          <a class="btn btn-outline" href="publications-zh.html">查看全部 157 篇 IEEE 論文</a>
+          <a class="btn btn-outline" href="#contact">實驗室聯絡方式</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="hero-svg" viewBox="0 0 320 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="20" width="280" height="220" rx="16" fill="rgba(15, 23, 42, 0.45)" stroke="rgba(125, 211, 252, 0.35)" stroke-width="1.5"/>
+          <g stroke="rgba(125, 211, 252, 0.45)" stroke-width="2" stroke-linecap="round">
+            <line x1="70" y1="20" x2="70" y2="6"/><line x1="106" y1="20" x2="106" y2="6"/>
+            <line x1="142" y1="20" x2="142" y2="6"/><line x1="178" y1="20" x2="178" y2="6"/>
+            <line x1="214" y1="20" x2="214" y2="6"/><line x1="250" y1="20" x2="250" y2="6"/>
+            <line x1="70" y1="240" x2="70" y2="254"/><line x1="106" y1="240" x2="106" y2="254"/>
+            <line x1="142" y1="240" x2="142" y2="254"/><line x1="178" y1="240" x2="178" y2="254"/>
+            <line x1="214" y1="240" x2="214" y2="254"/><line x1="250" y1="240" x2="250" y2="254"/>
+            <line x1="20" y1="70" x2="6" y2="70"/><line x1="20" y1="110" x2="6" y2="110"/>
+            <line x1="20" y1="150" x2="6" y2="150"/><line x1="20" y1="190" x2="6" y2="190"/>
+            <line x1="300" y1="70" x2="314" y2="70"/><line x1="300" y1="110" x2="314" y2="110"/>
+            <line x1="300" y1="150" x2="314" y2="150"/><line x1="300" y1="190" x2="314" y2="190"/>
+          </g>
+          <rect x="44" y="44" width="110" height="76" rx="8" fill="rgba(56, 189, 248, 0.16)" stroke="#38bdf8" stroke-width="1.2"/>
+          <text x="56" y="72" fill="#e0f2fe" font-family="monospace" font-size="11" font-weight="700">22nm SRAM</text>
+          <text x="56" y="90" fill="#7dd3fc" font-family="monospace" font-size="9.5">0.5V &middot; 10aJ/bit</text>
+          <text x="56" y="106" fill="#94a3b8" font-family="monospace" font-size="8.5">IEEE JSSC 2025</text>
+
+          <rect x="166" y="44" width="110" height="76" rx="8" fill="rgba(56, 189, 248, 0.12)" stroke="rgba(125, 211, 252, 0.65)" stroke-width="1.2"/>
+          <text x="178" y="72" fill="#e0f2fe" font-family="monospace" font-size="11" font-weight="700">AI / LLM PE</text>
+          <text x="178" y="90" fill="#7dd3fc" font-family="monospace" font-size="9.5">140 TOPS/W 16nm</text>
+          <text x="178" y="106" fill="#94a3b8" font-family="monospace" font-size="8.5">CAM+DIMC / KWS</text>
+
+          <rect x="44" y="134" width="232" height="82" rx="8" fill="rgba(15, 41, 66, 0.7)" stroke="rgba(125, 211, 252, 0.45)" stroke-width="1.2"/>
+          <text x="58" y="160" fill="#e0f2fe" font-family="monospace" font-size="11" font-weight="700">FinFET Resilience &amp; RISC-V</text>
+          <text x="58" y="180" fill="#7dd3fc" font-family="monospace" font-size="9.5">14nm Jitter BIST &middot; 16nm RISC-V (量測中)</text>
+          <text x="58" y="198" fill="#94a3b8" font-family="monospace" font-size="8.5">TSMC 7nm 規劃藍圖 &middot; Mixed-Signal</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="metrics-wrap">
+    <div class="metrics">
+      <div class="metric-card">
+        <div class="metric-val">9 ISSCC &middot; 19 JSSC</div>
+        <div class="metric-label">固態電路頂尖期刊與會議紀錄</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-val">157 篇</div>
+        <div class="metric-label">IEEE 論文總數（PI + Co-PI）</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-val">18 位成員</div>
+        <div class="metric-label">2 位指導教授 + 16 位碩博士生</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-val">50+ 項專利</div>
+        <div class="metric-label">中正大學晶片系統研究中心（2003 創立）</div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">實作晶片成果</div>
+          <h2>代表性測試晶片顯微照</h2>
+        </div>
+        <span class="section-count">已於 IEEE JSSC、OJ-SSCS 與 TCAS 發表驗證</span>
+      </div>
+
+      <div class="silicon-strip">
+        <a class="silicon-tile" href="research-finfet-riscv-zh.html">
+          <div class="silicon-img-box"><img src="assets/figures/fig_finfet_pjs_die.png" alt="14nm FinFET PJS 晶片顯微照" /></div>
+          <div class="silicon-tile-body">
+            <span class="silicon-tag">14nm FinFET &middot; TCAS-I '24</span>
+            <p class="silicon-tile-title">2.133-GHz 週期抖動感測器</p>
+            <p class="silicon-tile-meta">0.0192 mm&sup2; &middot; ~1 mW &middot; Sub-ps 解析度</p>
+            <p class="silicon-copy">&copy; IEEE &middot; DOI: 10.1109/TCSI.2024.3375396</p>
+          </div>
+        </a>
+
+        <a class="silicon-tile" href="research-memory-zh.html">
+          <div class="silicon-img-box"><img src="assets/figures/fig_mem_22nm_die.png" alt="22nm 256Kb SRAM 晶片顯微照" /></div>
+          <div class="silicon-tile-body">
+            <span class="silicon-tag">22nm CMOS &middot; JSSC '25</span>
+            <p class="silicon-tile-title">0.5-V 256-Kb 超低壓 SRAM</p>
+            <p class="silicon-tile-meta">125 MHz &middot; 10 aJ/bit &middot; 10 pW/bit 關斷</p>
+            <p class="silicon-copy">&copy; IEEE &middot; DOI: 10.1109/JSSC.2024.3520631</p>
+          </div>
+        </a>
+
+        <a class="silicon-tile" href="research-ai-accel-zh.html">
+          <div class="silicon-img-box"><img src="assets/figures/fig_ai_16nm_kws_die.png" alt="16nm 140-TOPS/W KWS 晶片顯微照" /></div>
+          <div class="silicon-tile-body">
+            <span class="silicon-tag">16nm FinFET &middot; TCAS-II '23</span>
+            <p class="silicon-tile-title">140-TOPS/W 1D-BCNN 關鍵字辨識</p>
+            <p class="silicon-tile-meta">0.1 mm&sup2; &middot; 5 &mu;J/推論 &middot; 95% 準確率</p>
+            <p class="silicon-copy">&copy; IEEE &middot; DOI: 10.1109/TCSII.2023.3290230</p>
+          </div>
+        </a>
+
+        <a class="silicon-tile" href="research-ai-accel-zh.html">
+          <div class="silicon-img-box"><img src="assets/figures/fig_ai_cam_die.png" alt="40nm CAM+DIMC FC-DNN 晶片顯微照" /></div>
+          <div class="silicon-tile-body">
+            <span class="silicon-tag">40nm CMOS &middot; OJ-SSCS '26</span>
+            <p class="silicon-tile-title">30.69-TOPS/W CAM+DIMC DNN</p>
+            <p class="silicon-tile-meta">0.095 mm&sup2; &middot; PI 與 Co-PI 共同具名論文</p>
+            <p class="silicon-copy">&copy; IEEE &middot; DOI: 10.1109/OJSSCS.2026.3696286</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="faculty">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">師資與官方資料</div>
+          <h2>計畫主持人（PI）與共同主持人（Co-PI）</h2>
+        </div>
+      </div>
+
+      <div class="faculty-grid">
+        <article class="card">
+          <div class="faculty-header">
+            <img class="faculty-photo" src="assets/prof_wang.jpg" alt="王進賢教授" />
+            <div>
+              <span class="role-badge">計畫主持人（PI）</span>
+              <h3 class="faculty-name">王進賢 教授（Prof. Jinn-Shyan Wang）</h3>
+              <p class="faculty-title">國立中正大學 電機工程學系 特聘教授<br />晶片系統研究中心 創辦人暨主任</p>
+            </div>
+          </div>
+          <ul class="faculty-list">
+            <li><strong>學歷：</strong>國立成功大學電機學士（1982）；國立交通大學電子研究所碩士（1984）、博士（1988）。</li>
+            <li><strong>經歷與服務：</strong>IEEE ISSCC 國際技術委員會委員（ITPC, 2007&ndash;2010）；中正電機系主任（2006&ndash;2009）；國科會微電子學門召集人（2009&ndash;2011）；工研院電子所／電通所 VLSI 設計部經理（1988&ndash;1995）。</li>
+            <li><strong>學術成果：</strong>148 篇 IEEE 論文（含 19 篇 IEEE JSSC、9 篇 ISSCC）、50+ 項專利；中國電機工程學會傑出電機工程教授獎（2009）；領導中正晶片系統研究中心獲經濟部大學產業經濟貢獻獎（2008，產業貢獻獎團隊獎）；2025 教育部「先進製程 IC 設計及驗證環境建置計畫」主持人。</li>
+            <li><strong>研究室與信箱：</strong>工一館 329 室 &middot; <span class="mono">ieegsw@ccu.edu.tw</span></li>
+          </ul>
+          <div class="profile-links">
+            <a class="pill-link" href="https://ee.ccu.edu.tw/p/412-1097-670.php?Lang=zh-tw" target="_blank" rel="noopener">中正電機師資頁 &rarr;</a>
+            <a class="pill-link" href="https://ieeexplore.ieee.org/author/37087145496" target="_blank" rel="noopener">IEEE Xplore（145 篇）&rarr;</a>
+            <a class="pill-link" href="https://ieeexplore.ieee.org/author/37677240400" target="_blank" rel="noopener">IEEE Xplore（第二檔案：3 篇）&rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="faculty-header">
+            <img class="faculty-photo" src="https://ee.ccu.edu.tw/var/file/97/1097/img/Nidhi_Photo.jpg" alt="Nidhi 教授" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="faculty-avatar-fallback" style="display:none;" aria-label="Prof. Nidhi">N</div>
+            <div>
+              <span class="role-badge">共同主持人（Co-PI）</span>
+              <h3 class="faculty-name">Prof. Nidhi</h3>
+              <p class="faculty-title">國立中正大學 電機工程學系 助理教授<br />晶片系統組</p>
+            </div>
+          </div>
+          <ul class="faculty-list">
+            <li><strong>學歷：</strong>印度理工學院羅帕爾分校（IIT Ropar）逕讀博士（2019&ndash;2025）；旁遮普大學 CCET 電子通訊工程學士（2015&ndash;2019）。</li>
+            <li><strong>研究專長：</strong>類比與混合訊號 IC 設計、高速低功耗 ADC 與動態比較器失調校準、SRAM 數位記憶體內運算（IMC）、Edge AI 加速器，以及低溫 CMOS 電路。</li>
+            <li><strong>開授課程：</strong>微電子學（一）（二）、類比積體電路設計、混合訊號積體電路。</li>
+            <li><strong>研究室與信箱：</strong>工一館 435 室 &middot; <span class="mono">nidhis@ccu.edu.tw</span></li>
+          </ul>
+          <div class="profile-links">
+            <a class="pill-link" href="https://ee.ccu.edu.tw/p/406-1097-83293,r823.php?Lang=en" target="_blank" rel="noopener">中正電機師資頁 &rarr;</a>
+            <a class="pill-link" href="https://ieeexplore.ieee.org/author/37089706710" target="_blank" rel="noopener">IEEE Xplore（11 篇）&rarr;</a>
+            <a class="pill-link" href="https://sites.google.com/view/nidhiccu/home" target="_blank" rel="noopener">個人網站 &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="research-tracks">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">研究主軸</div>
+          <h2>四大研究主題專頁</h2>
+        </div>
+        <span class="section-count">點擊進入各頁查看論文晶片圖、技術介紹與完整 IEEE 清單</span>
+      </div>
+
+      <div class="research-grid">
+        <div class="card track-card">
+          <div>
+            <div class="track-top">
+              <span class="track-num">主題 01</span>
+              <span class="section-count">70 篇 IEEE 論文</span>
+            </div>
+            <h3>FinFET 與抗變異 RISC-V</h3>
+            <p>
+              14nm FinFET 即時校準週期抖動感測器、22nm ISCPR 時序監測、寬頻 ADDLL，以及兩顆透過 TSRI 下線的
+              TSMC 16nm variation-resilient RISC-V 測試晶片（晶片已回、量測中，尚未發表），並規劃 TSMC 7nm FinFET 研究藍圖。
+            </p>
+            <div class="tags">
+              <span class="tag">14nm Jitter BIST</span>
+              <span class="tag">16nm RISC-V（量測中）</span>
+              <span class="tag">7nm 規劃中</span>
+              <span class="tag">ISCPR</span>
+            </div>
+          </div>
+          <a class="track-cta" href="research-finfet-riscv-zh.html">進入研究專頁與論文清單 &rarr;</a>
+        </div>
+
+        <div class="card track-card">
+          <div>
+            <div class="track-top">
+              <span class="track-num">主題 02</span>
+              <span class="section-count">32 篇 IEEE 論文</span>
+            </div>
+            <h3>超低電壓SRAM 與 IMC</h3>
+            <p>
+              22nm 0.5-V 125-MHz 256-Kb SRAM（10 aJ/bit 主動能耗、10 pW/bit 關斷功耗，頻率較 SOTA 快 6.25 倍）、
+              28nm 0.2-V 10T SRAM（41 nW 待機）、40nm 次臨界 ROM、自適應延遲快取與高速 TCAM/BiTCAM。
+            </p>
+            <div class="tags">
+              <span class="tag">22nm SRAM</span>
+              <span class="tag">10 aJ/bit</span>
+              <span class="tag">28nm 10T</span>
+              <span class="tag">TCAM / BiTCAM</span>
+            </div>
+          </div>
+          <a class="track-cta" href="research-memory-zh.html">進入研究專頁與論文清單 &rarr;</a>
+        </div>
+
+        <div class="card track-card">
+          <div>
+            <div class="track-top">
+              <span class="track-num">主題 03</span>
+              <span class="section-count">40 篇 IEEE 論文</span>
+            </div>
+            <h3>AI、LLM 與領域專用加速器</h3>
+            <p>
+              16nm 140-TOPS/W 1D-BCNN 關鍵字辨識晶片、40nm 30.69-TOPS/W CAM+DIMC FC-DNN 引擎、22nm 無乘法器
+              Base-2 Softmax（佈局後模擬 1.95&times; 效率）、Edge Llama 3 8B 叢集、FPGA/ASIC 加速器與 ISSCC/JSSC H.264 視訊晶片。
+            </p>
+            <div class="tags">
+              <span class="tag">16nm 140 TOPS/W</span>
+              <span class="tag">40nm CAM+DIMC</span>
+              <span class="tag">Base-2 Softmax</span>
+              <span class="tag">Edge LLM</span>
+            </div>
+          </div>
+          <a class="track-cta" href="research-ai-accel-zh.html">進入研究專頁與論文清單 &rarr;</a>
+        </div>
+
+        <div class="card track-card">
+          <div>
+            <div class="track-top">
+              <span class="track-num">主題 04</span>
+              <span class="section-count">15 篇 IEEE 論文</span>
+            </div>
+            <h3>混合訊號、生醫與低溫 CMOS</h3>
+            <p>
+              AI 輔助類比／混合訊號設計自動化（I-AMS-IC，中正）、低功耗助聽器濾波器與 CMOS 比較器（PI，中正）、
+              進行中的低溫 CMOS 探索（尚未發表），以及 Co-PI Prof. Nidhi 於 IIT Ropar 博士期間的軌對軌動態比較器（&lt;86 fJ&middot;ns）、1-GS/s Flash ADC 與 0.006-mm&sup2; 神經放大器（佈局後模擬）。
+            </p>
+            <div class="tags">
+              <span class="tag">I-AMS-IC（中正）</span>
+              <span class="tag">Cryogenic CMOS</span>
+              <span class="tag">比較器（IIT Ropar）</span>
+              <span class="tag">ADC / 生醫（IIT Ropar）</span>
+            </div>
+          </div>
+          <a class="track-cta" href="research-mixed-signal-zh.html">進入研究專頁與論文清單 &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">團隊與位置</div>
+          <h2>研究團隊與聯絡方式</h2>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3 style="margin-top:0;">實驗室團隊簡介</h3>
+          <p style="font-size:0.92rem; color:var(--ink-secondary); margin-bottom:0.9rem;">
+            本實驗室由 <strong>2 位指導教授（PI 與 Co-PI）</strong>與 <strong>16 位碩博士研究生</strong>組成，
+            完整涵蓋從 Python/PyTorch 演算法 quantization 與架構模擬、Verilog/SystemVerilog RTL 設計、
+            FPGA 上板驗證，到先進製程 FinFET/奈米 CMOS 晶片 tape-out 與實測分析。
+          </p>
+          <p style="font-size:0.9rem; color:var(--ink-secondary); margin:0;">
+            目前已完成<strong>兩顆透過 TSRI 下線的 TSMC 16nm variation-resilient RISC-V 測試晶片（晶片已回、量測中，尚未發表）</strong>，
+            並將 <strong>TSMC 7nm FinFET 設計</strong>納入後續研究規劃。
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0;">聯絡資訊</h3>
+          <table class="info-table">
+            <tr>
+              <th>單位</th>
+              <td>國立中正大學 電機工程學系</td>
+            </tr>
+            <tr>
+              <th>實驗室位置</th>
+              <td>工一館 432 室、426 室（Engineering Building I, Rooms 432 &amp; 426）</td>
+            </tr>
+            <tr>
+              <th>PI 信箱</th>
+              <td class="mono"><a href="mailto:ieegsw@ccu.edu.tw">ieegsw@ccu.edu.tw</a></td>
+            </tr>
+            <tr>
+              <th>Co-PI 信箱</th>
+              <td class="mono"><a href="mailto:nidhis@ccu.edu.tw">nidhis@ccu.edu.tw</a></td>
+            </tr>
+            <tr>
+              <th>地址</th>
+              <td>621301 嘉義縣民雄鄉大學路一段 168 號</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 國立中正大學電機工程學系 系統晶片實驗室（System-on-Chip Laboratory, CCU）。</span>
+      <span>
+        <a href="https://ee.ccu.edu.tw/p/412-1097-670.php?Lang=zh-tw" target="_blank" rel="noopener">PI（中正電機）</a> &middot;
+        <a href="https://ee.ccu.edu.tw/p/406-1097-83293,r823.php?Lang=en" target="_blank" rel="noopener">Co-PI（中正電機）</a> &middot;
+        <a href="publications-zh.html">全部 157 篇 IEEE 論文</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

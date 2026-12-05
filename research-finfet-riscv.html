@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinFET &amp; Variation-Resilient RISC-V | CCU SoC Lab</title>
+  <meta name="description" content="TSMC 16nm RISC-V Tape-Outs (in measurement) · 7nm Planned · 14nm FinFET Jitter BIST &amp; 22nm ISCPR" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SoC</span>
+        <span>SOC LAB</span>
+      </a>
+      <div class="topbar-right"><nav class="nav-links" aria-label="Research Navigation">
+        <a href="index.html">Home</a><a href="research-finfet-riscv.html" class="active">FinFET &amp; RISC-V</a><a href="research-memory.html">Memory &amp; IMC</a><a href="research-ai-accel.html">AI &amp; LLM Accelerators</a><a href="research-mixed-signal.html">Mixed-Signal &amp; Cryogenic</a><a href="publications.html">All Publications (157)</a>
+      </nav>
+        <div class="lang-toggle" aria-label="Language"><a href="research-finfet-riscv-zh.html">中文</a><a href="research-finfet-riscv.html" class="active">EN</a></div>
+      </div>
+    </div>
+  </header>
+  <section class="hero hero-compact">
+    <div class="hero-single">
+      <span class="eyebrow">Research Track 01 · Advanced-Node Silicon</span>
+      <h1>FinFET & Variation-Resilient RISC-V</h1>
+      <p class="hero-sub">TSMC 16nm RISC-V Tape-Outs (in measurement) · 7nm Planned · 14nm FinFET Jitter BIST & 22nm ISCPR</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#papers">Jump to All 70 IEEE Papers &darr;</a>      </div>
+    </div>
+  </section>
+
+  <div class="metrics-wrap">
+    <div class="metrics">
+      <div class="metric-card"><div class="metric-val">2× 16nm RISC-V</div><div class="metric-label">Taped Out via TSRI (In Measurement)</div></div>
+      <div class="metric-card"><div class="metric-val">0.0192 mm²</div><div class="metric-label">14nm FinFET 2.133-GHz PJS (~1 mW)</div></div>
+      <div class="metric-card"><div class="metric-val">14–26% Saved</div><div class="metric-label">22nm ISCPR Est. Power Reduction (5 Chips, ≤4.5% Margin)</div></div>
+      <div class="metric-card"><div class="metric-val">70 Papers</div><div class="metric-label">IEEE JSSC, ISSCC, TCAS & TVLSI</div></div>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Silicon &amp; Publication Figures</div>
+          <h2>Featured Chips, Architectures &amp; Measurements</h2>
+        </div>
+        <span class="section-count">Extracted from published IEEE papers by the PI and Co-PI</span>
+      </div>
+
+      <div class="fig-gallery">
+        <figure class="fig-card" style="margin:0;">
+          <div class="fig-frame dark-frame">
+            <img src="assets/figures/fig_finfet_pjs_die.png" alt="14nm FinFET 2.133-GHz Period-Jitter Sensor (PJS) Test-Chip Micrograph" loading="lazy" />
+          </div>
+          <figcaption class="fig-caption-box">
+            <p class="fig-caption-title">14nm FinFET 2.133-GHz Period-Jitter Sensor (PJS) Test-Chip Micrograph</p>
+            <p class="fig-caption-text">Integrated with an LPDDR4-4266 physical layer and on-chip 2.133-GHz PLL in 14nm FinFET CMOS. Occupies 0.0192 mm² (160 µm × 120 µm), achieves sub-ps runtime resolution without an external reference clock, measures 4.96–7.34 ps rms jitter across PVT corners, and consumes ~1 mW.</p>
+            <div class="fig-source"><a href="https://ieeexplore.ieee.org/document/10477395" target="_blank" rel="noopener">Source: Fig. 14 from J.-S. Wang &amp; P.-Y. Chou, IEEE TCAS-I, vol. 71, no. 7, July 2024 &rarr;</a></div>
+            <p class="fig-copy">© IEEE. Reprinted from J.-S. Wang and P.-Y. Chou, IEEE Trans. Circuits Syst. I, 2024, DOI: 10.1109/TCSI.2024.3375396.</p>
+          </figcaption>
+        </figure>
+        <figure class="fig-card" style="margin:0;">
+          <div class="fig-frame dark-frame">
+            <img src="assets/figures/fig_finfet_iscpr_layout.png" alt="22nm CMOS 54b×54b Multiplier with In-Situ Critical-Path Replica (ISCPR)" loading="lazy" />
+          </div>
+          <figcaption class="fig-caption-box">
+            <p class="fig-caption-title">22nm CMOS 54b×54b Multiplier with In-Situ Critical-Path Replica (ISCPR)</p>
+            <p class="fig-caption-text">Test macro fabricated across SS, TT, and FF 3-σ corner wafers in 22nm CMOS. Twin-cell in-situ canary placement eliminates voltage over-scaling (VOS) and post-silicon calibration, with an estimated 14–26% power reduction at 300 MHz across five chips (up to 26% on an FF-corner chip) and ≤4.5% voltage-scaling margin.</p>
+            <div class="fig-source"><a href="https://ieeexplore.ieee.org/document/10808985" target="_blank" rel="noopener">Source: Fig. 5 from J.-S. Wang, Y.-C. Miu &amp; C.-H. Wu, IEEE APCCAS 2024 &rarr;</a></div>
+            <p class="fig-copy">© IEEE. Reprinted from J.-S. Wang, Y.-C. Miu, and C.-H. Wu, IEEE APCCAS, 2024, DOI: 10.1109/APCCAS62602.2024.10808985.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="card prose">
+        <p>As CMOS scaling moves into nanometer FinFET nodes, pronounced die-to-die and within-die process-voltage-temperature (PVT) variations combined with high-frequency supply droop and clock jitter force conventional worst-case sign-off flows to reserve large, energy-wasting voltage guardbands. Our laboratory develops closed-loop variation-resilient processor and clocking architectures, including <strong>two TSMC 16nm variation-resilient RISC-V test chips taped out via TSRI (silicon received, measurement in progress; unpublished)</strong>, with <strong>TSMC 7nm FinFET designs planned</strong> on our research roadmap.</p>
+<p>Our published silicon validations demonstrate every critical building block of resilient SoCs: (1) <strong>in-situ timing-margin detection</strong> via 22nm ISCPR canary macros (estimated 14–26% power reduction across five SS/TT/FF corner chips) and PVT-aware TD-EDL error-detecting latches; (2) <strong>14nm FinFET runtime-calibrated clock period-jitter sensors</strong> achieving sub-ps resolution at ~1 mW without external reference clocks; and (3) <strong>wide-range, fast-locking cyclic half-delay-line ADDLLs</strong> and adaptive 1-point calibrated digital temperature sensors.</p>
+        <div class="callout"><strong>Advanced-Node Status &amp; Roadmap:</strong> Two TSMC 16nm variation-resilient RISC-V test chips have been taped out via TSRI (silicon received, measurement in progress; not yet published). TSMC 7nm FinFET designs are planned on our future research roadmap (no 7nm tape-out yet).</div>
+      </div>
+
+      <div class="subtopics-grid">
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 1.1 · Resilient Silicon</div>
+            <h3>In-Situ Timing Monitors & Variation-Resilient RISC-V</h3>
+            <p>Off-site critical-path replicas suffer from local mismatch, while in-situ error-detecting registers add delay and risk voltage over-scaling. Our ISCPR canary places twin replica cells directly beside critical-path gates—verified on 22nm SS/TT/FF corner chips with ≤4.5% voltage margin and up to 26% estimated power savings—and directly informs our two TSMC 16nm variation-resilient RISC-V test chips taped out via TSRI (silicon received, measurement in progress; unpublished).</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/10808985" target="_blank" rel="noopener">APCCAS 2024 · 22nm ISCPR Timing-Margin Detection &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/7982688" target="_blank" rel="noopener">IEEE TVLSI 2017 · PVT-Aware TD-EDL Study (10c) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/6487799" target="_blank" rel="noopener">IEEE ISSCC 2013 · 0.3-V Self-Super-Cutoff RISC Core &rarr;</a>
+          </div>
+        </article>
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 1.2 · FinFET Clock Diagnostics</div>
+            <h3>14nm FinFET Reference-Free Period-Jitter Sensors</h3>
+            <p>Using an edge-triggered delay-locked loop (eDLL), low-noise time amplifier (NDZ-TA), and automatic hidden runtime resolution calibration, our 14nm FinFET Period-Jitter Sensor (0.0192 mm²) tracks 2.133-GHz LPDDR4-4266 clocks at sub-ps resolution and ~1 mW without any external reference clock, making multi-instance embedding across complex SoCs practical.</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/10477395" target="_blank" rel="noopener">IEEE TCAS-I 2024 · 14nm FinFET Period-Jitter Sensor &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/9129845" target="_blank" rel="noopener">IEEE SSCL 2020 · Sub-mW Hidden Runtime Calibration &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/8657353" target="_blank" rel="noopener">IEEE TCAS-I 2019 · All-Digital Peak-to-Peak OCJM (16c) &rarr;</a>
+          </div>
+        </article>
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 1.3 · Synchronization & ULV Logic</div>
+            <h3>Wide-Range ADDLLs, Temp Sensors & Near-Vt Logic</h3>
+            <p>We developed a family of half-delay-line and cyclic All-Digital DLLs with fast lock-in and duty-cycle-distortion tolerance (ISSCC 2005, JSSC 2010, JSSC 2015), including a 3-MHz-to-1.8-GHz 65-nm ADDLL (A-SSCC 2014) and a 2.5-GHz 8-locking-cycle cyclic ADDLL (VLSI Symposium 2012), plus an in-time phase-maintenance ADDLL (TCAS-I 2015); 28-nm all-digital temperature sensors with adaptive 1-point calibration, and ultra-low-leakage near-threshold dynamic logic for long-standby IoT SoCs.</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/7265106" target="_blank" rel="noopener">IEEE JSSC 2015 · Cyclic Half-Delay-Line ADDLL (19c) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/5453304" target="_blank" rel="noopener">IEEE JSSC 2010 · Duty-Cycle-Tolerant ADDLL (32c) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/7428021" target="_blank" rel="noopener">ASP-DAC 2016 · 28-nm Adaptive-1P Temp Sensor &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="papers">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Complete Track Archive</div>
+          <h2>Published IEEE Papers</h2>
+        </div>
+        <span class="section-count">70 papers &middot; Every title links directly to IEEE Xplore</span>
+      </div>
+
+      <div class="pub-list">
+        <article class="pub-item">
+          <div class="pub-year">2024</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10808985" target="_blank" rel="noopener">In-Situ Critical-Path Replica for Variation-Aware Low-Power Designs with Timing Margin Detection</a></p>
+            <p class="pub-authors">J. -S. Wang; Y. -C. Miu; C. -H. Wu</p>
+            <p class="pub-venue">2024 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/10808985" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2024</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10477395" target="_blank" rel="noopener">Clock Period-Jitter Measurement With Low-Noise Runtime Calibration for Chips in FinFET CMOS</a></p>
+            <p class="pub-authors">J. -S. Wang; P. -Y. Chou</p>
+            <p class="pub-venue">IEEE Transactions on Circuits and Systems I: Regular Papers</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/10477395" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2020</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/9129845" target="_blank" rel="noopener">A Sub-mW On-Chip Period-Jitter Measurement Circuit Using Automatic Hidden Runtime Resolution Calibration</a></p>
+            <p class="pub-authors">P. -Y. Chou; Y. -C. Liu; T. -J. Lin; J. Wang; K. C. Wu; J. -S. Wang</p>
+            <p class="pub-venue">IEEE Solid-State Circuits Letters</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/9129845" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2019</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8657353" target="_blank" rel="noopener">An All-Digital On-Chip Peak-to-Peak Jitter Measurement Circuit With Automatic Resolution Calibration for High PVT-Variation Resilience</a></p>
+            <p class="pub-authors">P. -Y. Chou; J. -S. Wang</p>
+            <p class="pub-venue">IEEE Transactions on Circuits and Systems I: Regular Papers</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/8657353" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">16 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2018</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8618488" target="_blank" rel="noopener">Near-Threshold CORDIC Design with Dynamic Circuitry for Long-Standby IoT Applications</a></p>
+            <p class="pub-authors">P. -Y. Chou; Y. -B. Fang; B. -H. Chen; C. -T. Liu; T. -J. Lin; J. -S. Wang</p>
+            <p class="pub-venue">2018 31st IEEE International System-on-Chip Conference (SOCC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/8618488" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2018</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8618543" target="_blank" rel="noopener">A Low-Area, Low-Power, and Low-Leakage Error-Detecting Latch for Timing-Error Resilient System Designs</a></p>
+            <p class="pub-authors">C. -T. Liu; Z. -W. Chang; S. -N. Wei; J. -S. Wang; T. -J. Lin</p>
+            <p class="pub-venue">2018 31st IEEE International System-on-Chip Conference (SOCC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/8618543" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">2 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2018</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8565724" target="_blank" rel="noopener">A LOW-POWER HIGH-RESOLUTION ALL-DIGITAL ON-CHIP JITTER SENSOR FOR A 1-3 GHZ CLOCK GENERATOR</a></p>
+            <p class="pub-authors">P. -Y. Chou; W. -L. Lin; C. H. Cheng; T. -J. Lin; J. -H. Wang; J. -S. Wang</p>
+            <p class="pub-venue">2018 14th IEEE International Conference on Solid-State and Integrated Circuit Technology (ICSICT)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/8565724" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2017</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7982688" target="_blank" rel="noopener">Process/Voltage/Temperature-Variation-Aware Design and Comparative Study of Transition-Detector-Based Error-Detecting Latches for Timing-Error-Resilient Pipelined Systems</a></p>
+            <p class="pub-authors">J. -S. Wang; S. -N. Wei</p>
+            <p class="pub-venue">IEEE Transactions on Very Large Scale Integration (VLSI) Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7982688" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">10 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2017</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8252413" target="_blank" rel="noopener">An all-n-type dynamic adder for ultra-low-leakage IoT devices</a></p>
+            <p class="pub-authors">Y. -B. Fang; P. -Y. Chou; B. -H. Chen; T. -J. Lin; J. -S. Wang</p>
+            <p class="pub-venue">2017 IEEE 12th International Conference on ASIC (ASICON)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/8252413" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">2 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2017</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8052288" target="_blank" rel="noopener">Approximate Distributed Arithmetic for Variable-Latency Table Lookup</a></p>
+            <p class="pub-authors">Y. -H. Ting; T. -J. Lin; C. -C. Chang; C. -C. Hu; C. Yeh; J. -S. Wang</p>
+            <p class="pub-venue">2017 New Generation of CAS (NGCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/8052288" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2016</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7751533" target="_blank" rel="noopener">Design of ultra-low-leakage near-threshold dynamic circuits in nano CMOS for IoT applications</a></p>
+            <p class="pub-authors">B. -H. Chen; P. -Y. Chou; Y. -B. Fang; L. -K. Yong; T. -J. Lin; J. -S. Wang</p>
+            <p class="pub-venue">2016 IEEE 16th International Conference on Nanotechnology (IEEE-NANO)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7751533" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2016</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7428021" target="_blank" rel="noopener">Design of an all-digital temperature sensor in 28 nm CMOS using temperature-sensitive delay cells and adaptive-1P calibration for error reduction</a></p>
+            <p class="pub-authors">S. -Y. Li; P. -Y. Chou; J. -S. Wang</p>
+            <p class="pub-venue">2016 21st Asia and South Pacific Design Automation Conference (ASP-DAC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7428021" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">2 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2016</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7905508" target="_blank" rel="noopener">Overoptimistic voltage scaling in pre-error AVS systems and learning-based alleviation</a></p>
+            <p class="pub-authors">Y. -H. Ting; C. -Y. Wang; Y. -S. Chang; T. -J. Lin; S. -C. Chang; J. -S. Wang</p>
+            <p class="pub-venue">2016 29th IEEE International System-on-Chip Conference (SOCC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7905508" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2016</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7998767" target="_blank" rel="noopener">A low-power low-cost built-in jitter measurement circuit for DDR4-2133</a></p>
+            <p class="pub-authors">P. -Y. Chou; W. -L. Lin; T. -J. Lin; J. -H. Wang; J. -S. Wang</p>
+            <p class="pub-venue">2016 13th IEEE International Conference on Solid-State and Integrated Circuit Technology (ICSICT)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7998767" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2016</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7905495" target="_blank" rel="noopener">Variable-length VLIW encoding for code size reduction in embedded processors</a></p>
+            <p class="pub-authors">T. -Y. Shyu; B. -Y. Su; T. -J. Lin; C. Yeh; J. -S. Wang; T. -F. Chen</p>
+            <p class="pub-venue">2016 29th IEEE International System-on-Chip Conference (SOCC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7905495" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2015</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7265106" target="_blank" rel="noopener">A Wide-Range, Low-Power, All-Digital Delay-Locked Loop With Cyclic Half-Delay-Line Architecture</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -Y. Cheng; P. -Y. Chou; T. -Y. Yang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7265106" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">19 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2015</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6951481" target="_blank" rel="noopener">An All-Digital Delay-Locked Loop Using an In-Time Phase Maintenance Scheme for Low-Jitter Gigahertz Operations</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -Y. Cheng</p>
+            <p class="pub-venue">IEEE Transactions on Circuits and Systems I: Regular Papers</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6951481" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">14 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2014</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7008935" target="_blank" rel="noopener">A 3 MHz-to-1.8 GHz 94 μW-to-9.5 mW 0.0153-mm2 all-digital delay-locked loop in 65-nm CMOS</a></p>
+            <p class="pub-authors">C. -Y. Cheng; J. -S. Wang; P. -Y. Chou; S. -C. Chen; C. -T. Sun; Y. -H. Chu; T. -Y. Yang</p>
+            <p class="pub-venue">2014 IEEE Asian Solid-State Circuits Conference (A-SSCC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7008935" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2014</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7061281" target="_blank" rel="noopener">Comparative analysis of flip-flops in sub- and near-threshold operations</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Shih-Nung Wei</p>
+            <p class="pub-venue">2014 IEEE International Conference on Electron Devices and Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7061281" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2014</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7021159" target="_blank" rel="noopener">Operation-condition and timing-error collaborative monitoring for fixed-latency AVS designs</a></p>
+            <p class="pub-authors">P. -Y. Chou; C. -L. Liou; J. -S. Wang; T. -J. Lin</p>
+            <p class="pub-venue">2014 12th IEEE International Conference on Solid-State and Integrated Circuit Technology (ICSICT)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7021159" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2014</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7061192" target="_blank" rel="noopener">Technology migration study of digital CMOS temperature sensors</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Zong-Wu He; Jen-Hsiang Lee; Shang-Yi Lee</p>
+            <p class="pub-venue">2014 IEEE International Conference on Electron Devices and Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7061192" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2013</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6487799" target="_blank" rel="noopener">Self-super-cutoff power gating with state retention on a 0.3V 0.29fJ/cycle/gate 32b RISC core in 0.13µm CMOS</a></p>
+            <p class="pub-authors">J. -S. Chen; C. Yeh; J. -S. Wang</p>
+            <p class="pub-venue">2013 IEEE International Solid-State Circuits Conference Digest of Technical Papers</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6487799" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2013</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6180222" target="_blank" rel="noopener">Embedding Repeaters in Silicon IPs for Cross-IP Interconnections</a></p>
+            <p class="pub-authors">J. -S. Wang; K. -J. Chang; C. Yeh; S. -C. Chang</p>
+            <p class="pub-venue">IEEE Transactions on Very Large Scale Integration (VLSI) Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6180222" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2012</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6059463" target="_blank" rel="noopener">Towards Process Variation-Aware Power Gating</a></p>
+            <p class="pub-authors">C. Yeh; Y. -C. Chen; J. -S. Wang</p>
+            <p class="pub-venue">IEEE Transactions on Very Large Scale Integration (VLSI) Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6059463" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">10 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2012</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6243852" target="_blank" rel="noopener">Design of a 2.5-GHz, 3-ps jitter, 8-locking-cycle, all-digital delay-locked loop with cycle-by-cycle phase adjustment</a></p>
+            <p class="pub-authors">C. -Y. Cheng; J. -S. Wang; C. -T. Yeh; J. -S. Sheu</p>
+            <p class="pub-venue">2012 Symposium on VLSI Circuits (VLSIC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6243852" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">5 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2011</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6138664" target="_blank" rel="noopener">RSCE-aware ultra-low-voltage 40-nm CMOS circuits</a></p>
+            <p class="pub-authors">J. -S. Wang; K. -J. Chang; S. -Y. Yang; T. -H. Hsieh; C. Yeh</p>
+            <p class="pub-venue">2011 International SoC Design Conference</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6138664" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2011</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6131870" target="_blank" rel="noopener">A 0.35 V, 100 MHz, 0.19 μW/MHz, 3-locking-cycle all digital delay locked loop with asynchronous-deskewing technology in 55 nm CMOS technology</a></p>
+            <p class="pub-authors">C. -Y. Cheng; J. -S. Wang; C. -T. Yeh</p>
+            <p class="pub-venue">2011 International Symposium on Integrated Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6131870" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2011</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6157119" target="_blank" rel="noopener">ADDLL/VDD-biasing co-design for process characterization, performance calibration, and clock synchronization in variation-tolerant designs</a></p>
+            <p class="pub-authors">J. -S. Wang; Yung-Chen Chien; Jia-Hong Lin; C. -Y. Cheng; Ying-Ting Ma; Chung-Hsun Huang</p>
+            <p class="pub-venue">2011 9th IEEE International Conference on ASIC</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6157119" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2010</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/5453304" target="_blank" rel="noopener">A Duty-Cycle-Distortion-Tolerant Half-Delay-Line Low-Power Fast-Lock-in All-Digital Delay-Locked Loop</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -Y. Cheng; J. -C. Liu; Y. -C. Liu; Y. -M. Wang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/5453304" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">32 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2010</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/5537580" target="_blank" rel="noopener">A 55nm 1GHz one-cycle-locking de-skewing circuit</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -Y. Cheng; J. -C. Liu; Y. -C. Liu; Y. -M. Wang</p>
+            <p class="pub-venue">2010 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/5537580" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2010</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/5667809" target="_blank" rel="noopener">A 2-locking-cycle skew-compensation circuit with the capability of tracking runtime-variations</a></p>
+            <p class="pub-authors">C. -Y. Cheng; J. -S. Wang; Y. -C. Chien; Y. -M. Wang</p>
+            <p class="pub-venue">2010 10th IEEE International Conference on Solid-State and Integrated Circuit Technology</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/5667809" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2008</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4541540" target="_blank" rel="noopener">A low-voltage latch-adder based tree multiplier</a></p>
+            <p class="pub-authors">Tzu-Yuan Kuo; Jinn-Shyan Wang</p>
+            <p class="pub-venue">2008 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4541540" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2007</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4242381" target="_blank" rel="noopener">A 230mV-to-500mV 375KHz-to-16MHz 32b RISC Core in 0.18μm CMOS</a></p>
+            <p class="pub-authors">J. -S. Wang; J. -S. Chen; Y. -M. Wang; C. Yeh</p>
+            <p class="pub-venue">2007 IEEE International Solid-State Circuits Conference. Digest of Technical Papers</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4242381" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">5 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2007</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4425690" target="_blank" rel="noopener">A 0.67μW/MHz, 5ps Jitter, 4 Locking Cycles, 65nm ADDLL</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Chun-Yuan Cheng; Yu-Chia Liu; Yi-Ming Wang</p>
+            <p class="pub-venue">2007 IEEE Asian Solid-State Circuits Conference</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4425690" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2006</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1693480" target="_blank" rel="noopener">An improved SAR controller for DLL applications</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Yi-Ming Wang; Chun-Yuan Cheng; Yu-Chai Liu</p>
+            <p class="pub-venue">2006 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1693480" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">7 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2006</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1692999" target="_blank" rel="noopener">Design of STR level converters for SoCs using the multi-island dual-VDD design technique</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Yu-Juey Chang; Chingwei Yeh; Yuan-Hua Chu</p>
+            <p class="pub-venue">2006 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1692999" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2005</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1494049" target="_blank" rel="noopener">An ultra-low-power fast-lock-in small-jitter all-digital DLL</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Yi-Ming Wang; Chin-Hao Chen; Yu-Chia Liu</p>
+            <p class="pub-venue">ISSCC. 2005 IEEE International Digest of Technical Papers. Solid-State Circuits Conference, 2005.</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1494049" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">19 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2005</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1425723" target="_blank" rel="noopener">Design techniques for single-low-VDD CMOS systems</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Hung-Yu Li; Chingwei Yeh; Tien-Fu Chen</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1425723" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">9 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2004</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1302267" target="_blank" rel="noopener">A low-power half-delay-line fast skew-compensation circuit</a></p>
+            <p class="pub-authors">Yi-Ming Wang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1302267" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">17 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2004</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1349356" target="_blank" rel="noopener">Low-power fixed-width array multipliers</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Chien-Nan Kuo; Tsung-Han Yang</p>
+            <p class="pub-venue">Proceedings of the 2004 International Symposium on Low Power Electronics and Design (IEEE Cat. No.04TH8758)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1349356" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">14 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2004</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1263659" target="_blank" rel="noopener">The CMOS carry-forward adders</a></p>
+            <p class="pub-authors">Chung-Hsun Huang; Jinn-Shyan Wang; Chingwei Yeh; Chih-Jen Fang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1263659" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">12 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2004</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1329293" target="_blank" rel="noopener">Pseudo-footless CMOS domino logic circuits for high-performance VLSI designs</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Shang-Jyh Shieh; Chingwei Yeh; Yuan-Hsun Yeh</p>
+            <p class="pub-venue">2004 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1329293" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2004</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1337642" target="_blank" rel="noopener">A reliable low-power fast skew-compensation circuit</a></p>
+            <p class="pub-authors">Yi-Ming Wang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">ASP-DAC 2004: Asia and South Pacific Design Automation Conference 2004 (IEEE Cat. No.04EX753)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1337642" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2002</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/974546" target="_blank" rel="noopener">Design of high-performance CMOS priority encoders and incrementer/decrementers using multilevel lookahead and multilevel folding techniques</a></p>
+            <p class="pub-authors">Chung-Hsun Huang; Jinn-Shyan Wang; Yan-Chao Huang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/974546" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">58 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2002</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1031523" target="_blank" rel="noopener">Fast and compact dynamic ripple carry adder design</a></p>
+            <p class="pub-authors">Chih-Jen Fang; Chung-Hsun Huang; Jinn-Shyan Wang; Ching-Wei Yeh</p>
+            <p class="pub-venue">Proceedings. IEEE Asia-Pacific Conference on ASIC,</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1031523" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">17 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2002</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1031584" target="_blank" rel="noopener">0.9-V sense-amplifier-based reduced-clock-swing MTCMOS flip-flops</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Hung-Yu Li</p>
+            <p class="pub-venue">Proceedings. IEEE Asia-Pacific Conference on ASIC,</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1031584" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2001</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/938375" target="_blank" rel="noopener">Analysis and design of high-speed and low-power CMOS PLAs</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Ching-Rong Chang; Chingwei Yeh</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/938375" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">30 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2001</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/957574" target="_blank" rel="noopener">Design of low-power domino circuits using multiple supply voltages</a></p>
+            <p class="pub-authors">Shang-Jyh Shieh; Jinn-Shyan Wang</p>
+            <p class="pub-venue">ICECS 2001. 8th IEEE International Conference on Electronics, Circuits and Systems (Cat. No.01EX483)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/957574" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">9 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2001</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/922177" target="_blank" rel="noopener">A high-speed CMOS incrementer/decrementer</a></p>
+            <p class="pub-authors">Chung-Hsun Huang; Jinn-Shyan Wang; Yan-Chao Huang</p>
+            <p class="pub-venue">ISCAS 2001. The 2001 IEEE International Symposium on Circuits and Systems (Cat. No.01CH37196)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/922177" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">5 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2001</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/908469" target="_blank" rel="noopener">Charge-sharing alleviation and detection for CMOS domino circuits</a></p>
+            <p class="pub-authors">Shih-Chieh Chang; Ching-Hwa Cheng; Wen-Ben Jone; Shin-De Lee; Jinn-Shyan Wang</p>
+            <p class="pub-venue">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/908469" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">5 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2001</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/957573" target="_blank" rel="noopener">A contention-alleviated static keeper for high-performance domino logic circuits</a></p>
+            <p class="pub-authors">Shang-Jyh Shieh; Jinn-Shyan Wang; Yuan-Hsun Yeh</p>
+            <p class="pub-venue">ICECS 2001. 8th IEEE International Conference on Electronics, Circuits and Systems (Cat. No.01EX483)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/957573" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/871331" target="_blank" rel="noopener">High-speed and low-power CMOS priority encoders</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Chung-Hsun Huang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/871331" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">44 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/839918" target="_blank" rel="noopener">Design of a 3-V 300-MHz low-power 8-b×8-b pipelined multiplier using pulse-triggered TSPC flip-flops</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Po-Hui Yang; Duo Sheng</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/839918" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">36 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/857490" target="_blank" rel="noopener">A high-speed single-phase-clocked CMOS priority encoder</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Chun-Shing Huang</p>
+            <p class="pub-venue">2000 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/857490" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">8 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/857560" target="_blank" rel="noopener">A 1-GHz low-power transposition memory using new pulse-clocked D flip-flops</a></p>
+            <p class="pub-authors">Po-Hui Yang; Jinn-Shyan Wang; Yi-Ming Wang</p>
+            <p class="pub-venue">2000 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/857560" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">5 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/887173" target="_blank" rel="noopener">Low-speed scan testing of charge-sharing faults for CMOS domino circuits</a></p>
+            <p class="pub-authors">C. H. Cheng; W. B. Jone; J. S. Wang; S. C. Chang</p>
+            <p class="pub-venue">Proceedings IEEE International Symposium on Defect and Fault Tolerance in VLSI Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/887173" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/893663" target="_blank" rel="noopener">Charge sharing fault analysis and testing for CMOS domino logic circuits</a></p>
+            <p class="pub-authors">Ching-Hwa Cheng; Wen-Ben Jone; Jinn-Shyan Wang; Shih-Chieh Chang</p>
+            <p class="pub-venue">Proceedings of the Ninth Asian Test Symposium</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/893663" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/835101" target="_blank" rel="noopener">Power analysis and implementation of a low-power 300-MHz 8-b×8-b pipelined multiplier</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Po-Hui Yang</p>
+            <p class="pub-venue">Proceedings 2000. Design Automation Conference. (IEEE Cat. No.00CH37106)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/835101" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/896503" target="_blank" rel="noopener">Synthesis of CMOS domino circuits for charge sharing alleviation</a></p>
+            <p class="pub-authors">Ching-Hwa Cheng; Shih-Chieh Chang; Shin-De Li; Wen-Ben Jone; Jinn-Shyan Wang</p>
+            <p class="pub-venue">IEEE/ACM International Conference on Computer Aided Design. ICCAD - 2000. IEEE/ACM Digest of Technical Papers (Cat. No.00CH37140)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/896503" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1999</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/748197" target="_blank" rel="noopener">Segmented bus design for low-power systems</a></p>
+            <p class="pub-authors">J. Y. Chen; W. B. Jone; J. S. Wang; H. . -I. Lu; T. F. Chen</p>
+            <p class="pub-venue">IEEE Transactions on Very Large Scale Integration (VLSI) Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/748197" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">63 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1999</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/781232" target="_blank" rel="noopener">Layout techniques supporting the use of dual supply voltages for cell-based designs</a></p>
+            <p class="pub-authors">Chingwei Yeh; Yin-Shuin Kang; Shan-Jih Shieh; Jinn-Shyan Wang</p>
+            <p class="pub-venue">Proceedings 1999 Design Automation Conference (Cat. No. 99CH36361)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/781232" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">27 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1999</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/802872" target="_blank" rel="noopener">Charge sharing fault detection for CMOS domino logic circuits</a></p>
+            <p class="pub-authors">C. H. Cheng; S. C. Chang; J. S. Wang; W. B. Jone</p>
+            <p class="pub-venue">Proceedings 1999 IEEE International Symposium on Defect and Fault Tolerance in VLSI Systems (EFT&#x27;99)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/802872" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">16 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1999</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/759981" target="_blank" rel="noopener">Technology mapping for low power</a></p>
+            <p class="pub-authors">Chingwei Yeh; Chin-Chao Chang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">Proceedings of the ASP-DAC &#x27;99 Asia and South Pacific Design Automation Conference 1999 (Cat. No.99EX198)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/759981" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1999</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/780183" target="_blank" rel="noopener">A cell selection strategy for low power applications</a></p>
+            <p class="pub-authors">Chingwei Yeh; Chin-Chao Chang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">1999 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/780183" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1998</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/722815" target="_blank" rel="noopener">Design of standard cells used in low-power ASIC&#x27;s exploiting the multiple-supply-voltage scheme</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Shang-Jyh Shieh; J. . -C. Wang; C. . -W. Yeh</p>
+            <p class="pub-venue">Proceedings Eleventh Annual IEEE International ASIC Conference (Cat. No.98TH8372)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/722815" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">14 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1998</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/706849" target="_blank" rel="noopener">A pulse-triggered TSPC flip-flop for high-speed low-power VLSI design applications</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Po-Hui Yang</p>
+            <p class="pub-venue">1998 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/706849" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">10 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1997</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/621520" target="_blank" rel="noopener">A new true-single-phase-clocked double-edge-triggered flip-flop for low-power VLSI designs</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang</p>
+            <p class="pub-venue">1997 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/621520" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">12 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1995</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/523707" target="_blank" rel="noopener">Low-voltage low-power CMOS true-single-phase clocking scheme with locally asynchronous logic circuits</a></p>
+            <p class="pub-authors">Hong-Yi Huang; Kuo-Hsing Cheng; Jinn-Shyan Wang; Yuan-Hua Chu; Tain-Shun Wu; Chung-Yu Wu</p>
+            <p class="pub-venue">1995 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/523707" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">6 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1992</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/230269" target="_blank" rel="noopener">High-speed four-phase CMOS logic for complex high-speed VLSI</a></p>
+            <p class="pub-authors">Chung-Yu Wu; Kuo-Hsing Cheng; Jinn-Shyan Wang</p>
+            <p class="pub-venue">1992 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/230269" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1989</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/32040" target="_blank" rel="noopener">CMOS nonthreshold logic (NTL) and cascode nonthreshold logic (CNTL) for high-speed applications</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Chung-Yu Wu; Ming-Kai Tsai</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/32040" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">13 citations</span>
+            
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 System-on-Chip (SoC) Laboratory, Dept. of Electrical Engineering, National Chung Cheng University, Taiwan.</span>
+      <span>
+        <a href="https://ee.ccu.edu.tw/p/412-1097-670.php?Lang=en" target="_blank" rel="noopener">PI (CCU)</a> &middot;
+        <a href="https://ee.ccu.edu.tw/p/406-1097-83293,r823.php?Lang=en" target="_blank" rel="noopener">Co-PI (CCU)</a> &middot;
+        <a href="publications.html">All 157 IEEE Papers</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

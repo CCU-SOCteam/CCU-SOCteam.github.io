@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mixed-Signal, Biomedical &amp; Cryogenic CMOS | CCU SoC Lab</title>
+  <meta name="description" content="I-AMS-IC Automation, Cryogenic CMOS &amp; Co-PI Prof. Nidhi’s Doctoral Research on Comparators, ADCs &amp; Neural Front-Ends" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SoC</span>
+        <span>SOC LAB</span>
+      </a>
+      <div class="topbar-right"><nav class="nav-links" aria-label="Research Navigation">
+        <a href="index.html">Home</a><a href="research-finfet-riscv.html">FinFET &amp; RISC-V</a><a href="research-memory.html">Memory &amp; IMC</a><a href="research-ai-accel.html">AI &amp; LLM Accelerators</a><a href="research-mixed-signal.html" class="active">Mixed-Signal &amp; Cryogenic</a><a href="publications.html">All Publications (157)</a>
+      </nav>
+        <div class="lang-toggle" aria-label="Language"><a href="research-mixed-signal-zh.html">中文</a><a href="research-mixed-signal.html" class="active">EN</a></div>
+      </div>
+    </div>
+  </header>
+  <section class="hero hero-compact">
+    <div class="hero-single">
+      <span class="eyebrow">Research Track 04 · Analog, Mixed-Signal & Cryogenic</span>
+      <h1>Mixed-Signal, Biomedical & Cryogenic CMOS</h1>
+      <p class="hero-sub">I-AMS-IC Automation, Cryogenic CMOS & Co-PI Prof. Nidhi’s Doctoral Research on Comparators, ADCs & Neural Front-Ends</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#papers">Jump to All 15 IEEE Papers &darr;</a>      </div>
+    </div>
+  </section>
+
+  <div class="metrics-wrap">
+    <div class="metrics">
+      <div class="metric-card"><div class="metric-val"><86 fJ·ns</div><div class="metric-label">TS-RRDC EDP (Co-PI, Ph.D., IIT Ropar)</div></div>
+      <div class="metric-card"><div class="metric-val">770 µV IRN</div><div class="metric-label">180nm Comparator Noise (IIT Ropar)</div></div>
+      <div class="metric-card"><div class="metric-val">0.006 mm²</div><div class="metric-label">1.08-µW Neural Amp (Post-Layout Sim., IIT Ropar)</div></div>
+      <div class="metric-card"><div class="metric-val">15 Papers</div><div class="metric-label">IEEE TCAS-II, JSSC, VLSIC & MIXDES</div></div>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Silicon &amp; Publication Figures</div>
+          <h2>Featured Chips, Architectures &amp; Measurements</h2>
+        </div>
+        <span class="section-count">Extracted from published IEEE papers by the PI and Co-PI</span>
+      </div>
+
+      <div class="fig-gallery">
+        <figure class="fig-card fig-wide" style="margin:0;">
+          <div class="fig-frame">
+            <img src="assets/figures/fig_ams_comp_sch.png" alt="Schematic of the Modified Three-Stage Rail-to-Rail Dynamic Comparator (Co-PI, IIT Ropar)" loading="lazy" />
+          </div>
+          <figcaption class="fig-caption-box">
+            <p class="fig-caption-title">Schematic of the Modified Three-Stage Rail-to-Rail Dynamic Comparator (Co-PI, IIT Ropar)</p>
+            <p class="fig-caption-text">From Prof. Nidhi’s doctoral research at IIT Ropar: combines parallel two-stage NMOS and PMOS pre-amplifier signal paths driving a modified Strong-Arm latch with dual NMOS input pairs, achieving seamless 0–VDD common-mode operation, complementary kickback cancellation, and <86 fJ·ns worst-case EDP.</p>
+            <div class="fig-source"><a href="https://ieeexplore.ieee.org/document/11045153" target="_blank" rel="noopener">Source: Fig. 2 from N. Sharma et al. (IIT Ropar), IEEE TCAS-II, 2025 &rarr;</a></div>
+            <p class="fig-copy">© IEEE. Reprinted from N. Sharma et al., IEEE Trans. Circuits Syst. II, 2025, DOI: 10.1109/TCSII.2025.3581335.</p>
+          </figcaption>
+        </figure>
+        <figure class="fig-card" style="margin:0;">
+          <div class="fig-frame dark-frame">
+            <img src="assets/figures/fig_ams_comp_die.png" alt="180nm CMOS TS-RRDC Chip Micrograph, Layout &amp; Testbench (Co-PI, IIT Ropar)" loading="lazy" />
+          </div>
+          <figcaption class="fig-caption-box">
+            <p class="fig-caption-title">180nm CMOS TS-RRDC Chip Micrograph, Layout & Testbench (Co-PI, IIT Ropar)</p>
+            <p class="fig-caption-text">From Prof. Nidhi’s doctoral work at IIT Ropar: fabricated in 180nm CMOS (active area 25.8 µm × 19.43 µm, 1.8 V supply) with symmetrical layout minimizing static offset; silicon measurements confirm 770 µV input-referred noise at 0.9 V Vi,cm.</p>
+            <div class="fig-source"><a href="https://ieeexplore.ieee.org/document/11045153" target="_blank" rel="noopener">Source: Fig. 6(d) from N. Sharma et al. (IIT Ropar), IEEE TCAS-II, 2025 &rarr;</a></div>
+            <p class="fig-copy">© IEEE. Reprinted from N. Sharma et al., IEEE Trans. Circuits Syst. II, 2025, DOI: 10.1109/TCSII.2025.3581335.</p>
+          </figcaption>
+        </figure>
+        <figure class="fig-card" style="margin:0;">
+          <div class="fig-frame dark-frame">
+            <img src="assets/figures/fig_ams_neural_layout.png" alt="0.006-mm² Fully Differential Low-Area Neural Amplifier Layout (Co-PI, IIT Ropar)" loading="lazy" />
+          </div>
+          <figcaption class="fig-caption-box">
+            <p class="fig-caption-title">0.006-mm² Fully Differential Low-Area Neural Amplifier Layout (Co-PI, IIT Ropar)</p>
+            <p class="fig-caption-text">From Prof. Nidhi’s doctoral work at IIT Ropar: capacitively coupled instrumentation amplifier (CCIA) using a 4-series unit capacitor feedback network (15 fF equivalent) with post-layout simulation results of 1.08 µW power, 35.6 dB gain (93 dB OTA open-loop), 66 dB CMRR, 12.4 µV IRN (1–5 kHz), and 70 dB THD.</p>
+            <div class="fig-source"><a href="https://ieeexplore.ieee.org/document/10613933" target="_blank" rel="noopener">Source: Fig. 7 from S. Sharma et al. (IIT Ropar), IEEE MIXDES 2024 &rarr;</a></div>
+            <p class="fig-copy">© IEEE. Reprinted from S. Sharma, Shivdeep, N. Sharma, and D. M. Das, IEEE MIXDES, 2024, DOI: 10.23919/MIXDES62605.2024.10613933.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="card prose">
+        <p>High-speed, low-power analog and mixed-signal (AMS) building blocks bridge physical sensors, biomedical interfaces, and high-speed data converters with digital SoC compute. At CCU, this track combines PI Prof. Wang’s foundational CMOS comparator, hearing-aid filter bank, and mixed-signal portfolio with Co-PI Prof. Nidhi’s expertise in AI-assisted AMS design automation (I-AMS-IC, IS3C 2025) and cryogenic CMOS circuit exploration for quantum and hybrid computing.</p>
+<p><em>Attribution Note:</em> The dynamic comparator, offset calibration, Flash ADC, and neural amplifier publications from 2022&ndash;2025 listed below represent <strong>Co-PI Prof. Nidhi&rsquo;s prior doctoral research conducted at IIT Ropar</strong> before joining CCU; these foundations now directly support ongoing mixed-signal, IMC, and cryogenic IC projects at the CCU SoC Laboratory.</p>
+        
+      </div>
+
+      <div class="subtopics-grid">
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 4.1 · Co-PI Prior Work (IIT Ropar)</div>
+            <h3>Rail-to-Rail Dynamic Comparators & Offset Calibration</h3>
+            <p>In Prof. Nidhi’s doctoral research at IIT Ropar, a silicon-validated 180nm three-stage comparator (25.8×19.43 µm²) used parallel NMOS/PMOS pre-amplifiers to maintain <86 fJ·ns EDP and 770 µV IRN across 0–1.8 V Vi,cm (TCAS-II 2025). Companion IIT Ropar works delivered <160 ps delay (81 fJ·ns EDP, 10c) and 66-µW dead-zone-free time-domain bulk-tuned offset cancellation (MIXDES 2024).</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/11045153" target="_blank" rel="noopener">IEEE TCAS-II 2025 · 180nm Rail-to-Rail TS-RRDC (IIT Ropar) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/10766411" target="_blank" rel="noopener">2024 · Cross-Coupled Dynamic Comparator (IIT Ropar, 10c) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/10613940" target="_blank" rel="noopener">MIXDES 2024 · 66-µW Time-Domain Offset Cancellation (IIT Ropar) &rarr;</a>
+          </div>
+        </article>
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 4.2 · Data Converters & Bio-ICs</div>
+            <h3>1-GS/s Flash ADCs, Neural Amplifiers & Hearing-Aid Filters</h3>
+            <p>Prof. Nidhi’s doctoral work at IIT Ropar demonstrated a 6-bit 1-GS/s partially active 65-nm Flash ADC with background comparator offset correction (iSES 2022) and designed a 0.006-mm² fully differential CCIA neural amplifier with 1.08 µW power and 66 dB mean CMRR in post-layout simulation (MIXDES 2024). At CCU, Prof. Wang’s group previously demonstrated a 0.36-V 33.3-µW 18-band hearing-aid filter bank in 40nm CMOS (VLSI Circuits 2013).</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/10027049" target="_blank" rel="noopener">iSES 2022 · 6-bit 1-GS/s Flash ADC (Co-PI, IIT Ropar) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/10613933" target="_blank" rel="noopener">MIXDES 2024 · 0.006-mm² Neural Amplifier (Co-PI, IIT Ropar) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/6578684" target="_blank" rel="noopener">VLSI Circuits 2013 · 0.36-V Hearing-Aid Filter Bank (PI, CCU) &rarr;</a>
+          </div>
+        </article>
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 4.3 · CCU Research & Cryogenic CMOS</div>
+            <h3>I-AMS-IC Explainable ML Sizing & Cryogenic CMOS</h3>
+            <p>At CCU, our I-AMS-IC framework integrates interpretable, trustworthy ML models predicting circuit design variables from ten key performance indicators (IS3C 2025). In parallel, Co-PI Prof. Nidhi’s group is exploring cryogenic CMOS circuit topologies (ongoing, not yet published) for low-temperature quantum/hybrid computing interfaces, building on Prof. Wang’s classic high-performance CMOS comparator and mixed-signal work at CCU (JSSC 2003, 66 citations).</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/11131067" target="_blank" rel="noopener">IS3C 2025 · Intelligent Analog &amp; Mixed-Signal IC (CCU) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/10277170" target="_blank" rel="noopener">WINTECHCON 2023 · Self-Calibration Logic (Co-PI, IIT Ropar) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/1175506" target="_blank" rel="noopener">IEEE JSSC 2003 · High-Performance CMOS Comparators (PI, CCU, 66c) &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="papers">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Complete Track Archive</div>
+          <h2>Published IEEE Papers</h2>
+        </div>
+        <span class="section-count">15 papers &middot; Every title links directly to IEEE Xplore</span>
+      </div>
+
+      <div class="pub-list">
+        <article class="pub-item">
+          <div class="pub-year">2025</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11045153" target="_blank" rel="noopener">A Modified Three Stage Dynamic Comparator Achieving Rail-to-Rail Input Common-Mode Range With &lt;86 fJ · ns EDP</a></p>
+            <p class="pub-authors">N. Sharma; S. A. Thomas; V. Hande; D. M. Das</p>
+            <p class="pub-venue">IEEE Transactions on Circuits and Systems II: Express Briefs</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/11045153" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">5 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2025</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11131067" target="_blank" rel="noopener">Intelligent Analog and Mixed-Signal IC (I-AMS-IC) Design: A Conceptual Framework, and Case Study on AI Integration</a></p>
+            <p class="pub-authors">N. Sharma; A. Pratap; D. M. Das; D. M. Das</p>
+            <p class="pub-venue">2025 Seventh International Symposium on Computer, Consumer and Control (IS3C)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/11131067" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2024</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10766411" target="_blank" rel="noopener">A Dynamic Comparator With Cross-Coupled Pre-Amplifier With &lt;160 ps Delay and 81 fJ.ns EDP</a></p>
+            <p class="pub-authors">N. Sharma; V. Hande; D. M. Das</p>
+            <p class="pub-venue">Integrated Circuits and Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/10766411" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">10 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2024</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10613933" target="_blank" rel="noopener">A 0.006 mm2 Low Input Capacitance Low Power Fully Differential Neural Amplifier</a></p>
+            <p class="pub-authors">S. Sharma; Shivdeep; N. Sharma; D. M. Das</p>
+            <p class="pub-venue">2024 31st International Conference on Mixed Design of Integrated Circuits and System (MIXDES)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/10613933" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2024</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10613940" target="_blank" rel="noopener">A 66 µW Asynchronous Time-Domain Bulk-Tuned Offset Cancellation Circuit for High-Precision Dynamic Comparator</a></p>
+            <p class="pub-authors">N. Sharma; S. Sharma; D. M. Das</p>
+            <p class="pub-venue">2024 31st International Conference on Mixed Design of Integrated Circuits and System (MIXDES)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/10613940" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2023</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10277170" target="_blank" rel="noopener">A Self-Calibration Logic Circuit Agnostic To Offset Calibration Technique For High-Precision Dynamic Comparator</a></p>
+            <p class="pub-authors">N. Sharma; R. K. Srivastava; V. Hande; D. Sehgal; D. M. Das</p>
+            <p class="pub-venue">2023 IEEE Women in Technology Conference (WINTECHCON)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/10277170" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">2 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2022</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10027049" target="_blank" rel="noopener">6-bit 1-GS/s Partially Active Flash ADC with Comparator Offset Correction</a></p>
+            <p class="pub-authors">N. Sharma; V. Hande; R. K. Srivastava; D. M. Das</p>
+            <p class="pub-venue">2022 IEEE International Symposium on Smart Electronic Systems (iSES)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/10027049" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2013</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6578684" target="_blank" rel="noopener">A 0.36V, 33.3 µ W 18-band ANSI S1.11 1/3-octave filter bank for digital hearing aids in 40nm CMOS</a></p>
+            <p class="pub-authors">J. -S. Wang; K. -J. Chang; T. -J. Lin; R. W. Prasojo; C. Yeh</p>
+            <p class="pub-venue">2013 Symposium on VLSI Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6578684" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2011</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6157111" target="_blank" rel="noopener">Low power shift registers for megabits CMOS image sensors</a></p>
+            <p class="pub-authors">J. -S. Wang; Tsung-Han Hsieh; Keng-Jui Chang; Chingwei Yeh</p>
+            <p class="pub-venue">2011 9th IEEE International Conference on ASIC</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6157111" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2005</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1464926" target="_blank" rel="noopener">A low-power high-SFDR CMOS direct digital frequency synthesizer</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Shiang-Jiun Lin; Chingwei Yeh</p>
+            <p class="pub-venue">2005 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1464926" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2005</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1464823" target="_blank" rel="noopener">An all-digital pulsewidth control loop</a></p>
+            <p class="pub-authors">Yi-Ming Wang; Chang-Fen Hu; Yi-Jen Chen; Jinn-Shyan Wang</p>
+            <p class="pub-venue">2005 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1464823" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2004</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1329424" target="_blank" rel="noopener">An all-digital 50% duty-cycle corrector</a></p>
+            <p class="pub-authors">Yi-Ming Wang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">2004 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1329424" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">22 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2003</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1175506" target="_blank" rel="noopener">High-performance and power-efficient CMOS comparators</a></p>
+            <p class="pub-authors">Chung-Hsun Huang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1175506" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">66 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2002</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1035952" target="_blank" rel="noopener">Low-voltage pulsewidth control loops for SOC applications</a></p>
+            <p class="pub-authors">Po-Hui Yang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1035952" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">42 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2001</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/922259" target="_blank" rel="noopener">A high-efficiency CMOS charge pump circuit</a></p>
+            <p class="pub-authors">Sheng-Yeh Lai; Jinn-Shyan Wang</p>
+            <p class="pub-venue">ISCAS 2001. The 2001 IEEE International Symposium on Circuits and Systems (Cat. No.01CH37196)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/922259" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">7 citations</span>
+            
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 System-on-Chip (SoC) Laboratory, Dept. of Electrical Engineering, National Chung Cheng University, Taiwan.</span>
+      <span>
+        <a href="https://ee.ccu.edu.tw/p/412-1097-670.php?Lang=en" target="_blank" rel="noopener">PI (CCU)</a> &middot;
+        <a href="https://ee.ccu.edu.tw/p/406-1097-83293,r823.php?Lang=en" target="_blank" rel="noopener">Co-PI (CCU)</a> &middot;
+        <a href="publications.html">All 157 IEEE Papers</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

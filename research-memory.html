@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ultra-Low-Voltage Memory &amp; IMC | CCU SoC Lab</title>
+  <meta name="description" content="22nm 0.5-V 10-aJ/bit SRAM, 28nm 0.2-V 10T Sub-Vt SRAM, 40nm ROM, Adaptive-Latency Caches &amp; TCAM/BiTCAM" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SoC</span>
+        <span>SOC LAB</span>
+      </a>
+      <div class="topbar-right"><nav class="nav-links" aria-label="Research Navigation">
+        <a href="index.html">Home</a><a href="research-finfet-riscv.html">FinFET &amp; RISC-V</a><a href="research-memory.html" class="active">Memory &amp; IMC</a><a href="research-ai-accel.html">AI &amp; LLM Accelerators</a><a href="research-mixed-signal.html">Mixed-Signal &amp; Cryogenic</a><a href="publications.html">All Publications (157)</a>
+      </nav>
+        <div class="lang-toggle" aria-label="Language"><a href="research-memory-zh.html">中文</a><a href="research-memory.html" class="active">EN</a></div>
+      </div>
+    </div>
+  </header>
+  <section class="hero hero-compact">
+    <div class="hero-single">
+      <span class="eyebrow">Research Track 02 · Embedded Memory</span>
+      <h1>Ultra-Low-Voltage Memory & In-Memory Computing</h1>
+      <p class="hero-sub">22nm 0.5-V 10-aJ/bit SRAM, 28nm 0.2-V 10T Sub-Vt SRAM, 40nm ROM, Adaptive-Latency Caches & TCAM/BiTCAM</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#papers">Jump to All 32 IEEE Papers &darr;</a>      </div>
+    </div>
+  </section>
+
+  <div class="metrics-wrap">
+    <div class="metrics">
+      <div class="metric-card"><div class="metric-val">0.5V · 125MHz</div><div class="metric-label">22nm 256-Kb SRAM (6.25× SOTA fmax)</div></div>
+      <div class="metric-card"><div class="metric-val">10 aJ/bit</div><div class="metric-label">Active Energy (91% Reduction) · 10 pW/bit SD</div></div>
+      <div class="metric-card"><div class="metric-val">0.2V · 41 nW</div><div class="metric-label">28nm 32-Kb 10T SRAM (52 Citations)</div></div>
+      <div class="metric-card"><div class="metric-val">32 Papers</div><div class="metric-label">IEEE JSSC, ISSCC, TCAS & TVLSI</div></div>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Silicon &amp; Publication Figures</div>
+          <h2>Featured Chips, Architectures &amp; Measurements</h2>
+        </div>
+        <span class="section-count">Extracted from published IEEE papers by the PI and Co-PI</span>
+      </div>
+
+      <div class="fig-gallery">
+        <figure class="fig-card" style="margin:0;">
+          <div class="fig-frame dark-frame">
+            <img src="assets/figures/fig_mem_22nm_die.png" alt="22nm 256-Kb Ultra-Low-Voltage SRAM Die Photograph" loading="lazy" />
+          </div>
+          <figcaption class="fig-caption-box">
+            <p class="fig-caption-title">22nm 256-Kb Ultra-Low-Voltage SRAM Die Photograph</p>
+            <p class="fig-caption-text">Fabricated in 22nm CMOS (376.14 µm × 172.16 µm, 8 banks + MBIST) utilizing coordinated column-wise NL-CVDD, row-wise NR-CVSS, and BLUD bitline assist circuits. Operates down to 0.45 V (100 MHz) and achieves 125 MHz, 10 aJ/bit active energy, 12 pW/bit deep-sleep, and 10 pW/bit shutdown power at 0.5 V.</p>
+            <div class="fig-source"><a href="https://ieeexplore.ieee.org/document/10820858" target="_blank" rel="noopener">Source: Fig. 14(b) from J.-S. Wang, C.-T. Liu &amp; Y.-C. Hou, IEEE JSSC, vol. 60, no. 8, Aug. 2025 &rarr;</a></div>
+            <p class="fig-copy">© IEEE. Reprinted from J.-S. Wang, C.-T. Liu, and Y.-C. Hou, IEEE J. Solid-State Circuits, 2025, DOI: 10.1109/JSSC.2024.3520631.</p>
+          </figcaption>
+        </figure>
+        <figure class="fig-card" style="margin:0;">
+          <div class="fig-frame">
+            <img src="assets/figures/fig_mem_22nm_meas.png" alt="Measured 22nm SRAM fmax &amp; Energy/bit Across 0.45–0.7 V" loading="lazy" />
+          </div>
+          <figcaption class="fig-caption-box">
+            <p class="fig-caption-title">Measured 22nm SRAM fmax & Energy/bit Across 0.45–0.7 V</p>
+            <p class="fig-caption-text">Silicon characterization confirms a minimum energy point (Emin) at 0.5 V with 10 aJ/bit active energy and 125 MHz fmax—delivering a 6.25× frequency improvement, 91% energy reduction, and 37% PPA improvement over prior 0.5-V SRAMs.</p>
+            <div class="fig-source"><a href="https://ieeexplore.ieee.org/document/10820858" target="_blank" rel="noopener">Source: Fig. 15 from J.-S. Wang, C.-T. Liu &amp; Y.-C. Hou, IEEE JSSC, Aug. 2025 &rarr;</a></div>
+            <p class="fig-copy">© IEEE. Reprinted from J.-S. Wang, C.-T. Liu, and Y.-C. Hou, IEEE J. Solid-State Circuits, 2025, DOI: 10.1109/JSSC.2024.3520631.</p>
+          </figcaption>
+        </figure>
+        <figure class="fig-card" style="margin:0;">
+          <div class="fig-frame dark-frame">
+            <img src="assets/figures/fig_mem_10t_die.png" alt="28nm 32-Kb 10T Sub-Threshold SRAM Die Photograph" loading="lazy" />
+          </div>
+          <figcaption class="fig-caption-box">
+            <p class="fig-caption-title">28nm 32-Kb 10T Sub-Threshold SRAM Die Photograph</p>
+            <p class="fig-caption-text">Fabricated in 28nm CMOS (271 µm × 394 µm, 8 sub-macros + MBIST) with bit-interleaved half-select-disturbance-free 10T bitcells, iDCVSL sensing, and super-cutoff power gating, achieving 0.2-V retention and 41-nW standby power.</p>
+            <div class="fig-source"><a href="https://ieeexplore.ieee.org/document/8267499" target="_blank" rel="noopener">Source: Fig. 29 from Y.-C. Chien &amp; J.-S. Wang, IEEE TCAS-I, vol. 65, no. 8, Aug. 2018 (52 citations) &rarr;</a></div>
+            <p class="fig-copy">© IEEE. Reprinted from Y.-C. Chien and J.-S. Wang, IEEE Trans. Circuits Syst. I, 2018, DOI: 10.1109/TCSI.2018.2792428.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="card prose">
+        <p>Embedded memories dominate silicon area and leakage/dynamic power in modern SoCs and AI accelerators, and typically set the minimum operating voltage (V<sub>min</sub>) bottleneck of the entire chip. Over more than two decades, our laboratory has delivered silicon-proven SRAM, ROM, cache, and CAM macros across bulk CMOS, 40nm, 28nm, and 22nm nodes.</p>
+<p>Our <strong>IEEE JSSC 2025</strong> 22-nm 256-Kb SRAM resolves the classic tradeoff between low-voltage assist overhead and access speed by coordinating read, write, hold, retention, and shutdown assist into a unified no-DC-current bias architecture—reaching <strong>125 MHz at 0.5 V with 10 aJ/bit active energy</strong> (6.25&times; faster and 91% lower energy than prior state-of-the-art 0.5-V SRAMs).</p>
+        
+      </div>
+
+      <div class="subtopics-grid">
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 2.1 · 22nm & 28nm ULV SRAM</div>
+            <h3>Coordinated Assist 22nm SRAM & 0.2-V 10T Bitcells</h3>
+            <p>By combining column-wise NL-CVDD, row-wise NR-CVSS, and BLUD bitline assist, our 22nm 256-Kb CA-6T SRAM operates from 0.45 V to 0.7 V with 37% PPA improvement (JSSC 2025), complemented by VSS-assist read-speed data-dependency analysis (APCCAS 2025) and our widely cited 28nm 0.2-V 41-nW 10T SRAM (TCAS-I 2018, 52 citations).</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/10820858" target="_blank" rel="noopener">IEEE JSSC 2025 · 0.5-V 256-Kb 22-nm SRAM &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/11378403" target="_blank" rel="noopener">APCCAS 2025 · VSS-Assist LV SRAM Read Speed &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/8267499" target="_blank" rel="noopener">IEEE TCAS-I 2018 · 0.2-V 32-Kb 10T SRAM (52c) &rarr;</a>
+          </div>
+        </article>
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 2.2 · Sub-Vt ROM & ULV Caches</div>
+            <h3>0.21-V Edge ROMs & Guardband-Free Caches</h3>
+            <p>For always-on AI-IoT edge nodes with long standby periods, we developed 0.21-V NAND-ROM and 0.23-V OAI-ROM in 40-nm CMOS that eliminate flag-table leakage overhead. At the processor cache level, our ULV-Turbo and zero-counting adaptive-latency caches tolerate low-voltage delay faults to remove conservative voltage guardbands.</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/9181078" target="_blank" rel="noopener">ISCAS 2020 · 0.21-V 40-nm NAND-ROM &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/7812737" target="_blank" rel="noopener">IEEE TVLSI 2017 · ULV-Turbo Cache &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/7426799" target="_blank" rel="noopener">IEEE TCAS-II 2016 · Adaptive-Latency Cache &rarr;</a>
+          </div>
+        </article>
+        <article class="subtopic-card">
+          <div>
+            <div class="subtopic-kicker">Sub-Area 2.3 · Associative Memory & IMC</div>
+            <h3>High-Speed AND-Type TCAM & Dual-Port BiTCAM</h3>
+            <p>We developed tree-style AND-type match-line schemes, segmented search lines, and adaptively dividable dual-port BiTCAM macros for IP routing and mobile pattern matching across IEEE JSSC and ISSCC—circuit foundations that now directly power our 2026 CAM-based in-memory search and DIMC AI inference engines.</p>
+          </div>
+          <div class="subtopic-refs">
+            <a href="https://ieeexplore.ieee.org/document/4907334" target="_blank" rel="noopener">IEEE JSSC 2009 · Dual-Port BiTCAM (27c) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/4444583" target="_blank" rel="noopener">IEEE JSSC 2008 · High-Speed Low-Power TCAM (47c) &rarr;</a>
+<a href="https://ieeexplore.ieee.org/document/1624400" target="_blank" rel="noopener">IEEE JSSC 2006 · AND-Type Match-Line CAM (42c) &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="papers">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Complete Track Archive</div>
+          <h2>Published IEEE Papers</h2>
+        </div>
+        <span class="section-count">32 papers &middot; Every title links directly to IEEE Xplore</span>
+      </div>
+
+      <div class="pub-list">
+        <article class="pub-item">
+          <div class="pub-year">2025</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10820858" target="_blank" rel="noopener">A 0.5-V 125-MHz 256-Kb 22-nm SRAM With 10-aJ/bit Active Energy and 10-pW/bit Shutdown Power</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -T. Liu; Y. -C. Hou</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/10820858" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2025</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11378403" target="_blank" rel="noopener">On the Data Dependency of the Read Speed of Low-Voltage SRAM with VSS-Assist Circuitry</a></p>
+            <p class="pub-authors">C. -T. Liu; Y. -C. Hou; T. -J. Lin; J. -S. Wang</p>
+            <p class="pub-venue">2025 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/11378403" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2020</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/9181078" target="_blank" rel="noopener">A 0.21V 40nm NAND-ROM for IoT Sensing Systems with Long Standby Periods</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -X. Xue; C. -T. Liu; T. -J. Lin</p>
+            <p class="pub-venue">2020 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/9181078" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2020</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/9051040" target="_blank" rel="noopener">A 0.23V 40nm OAI-ROM with Low Active and Standby Power for AI-based IoT Edge Devices</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -X. Xue; C. -T. Liu; T. -J. Lin</p>
+            <p class="pub-venue">2020 International Conference on Electronics, Information, and Communication (ICEIC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/9051040" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2020</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/9196482" target="_blank" rel="noopener">Low-Active-Energy and Low-Standby-Power Sub-threshold ROM for IoT Edge Sensing Systems</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -T. Liu; C. -H. Wang</p>
+            <p class="pub-venue">2020 International Symposium on VLSI Design, Automation and Test (VLSI-DAT)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/9196482" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2018</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8267499" target="_blank" rel="noopener">A 0.2 V 32-Kb 10T SRAM With 41 nW Standby Power for IoT Applications</a></p>
+            <p class="pub-authors">Y. -C. Chien; J. -S. Wang</p>
+            <p class="pub-venue">IEEE Transactions on Circuits and Systems I: Regular Papers</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/8267499" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">52 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2018</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8394710" target="_blank" rel="noopener">Comparative study of sub-Vt SRAM bitcells based on noise-margin-aware design</a></p>
+            <p class="pub-authors">J. -S. Wang; Y. -S. Lin; W. -J. Weng; C. -T. Liu; Y. -C. Chien</p>
+            <p class="pub-venue">2018 7th International Symposium on Next Generation Electronics (ISNE)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/8394710" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2017</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7812737" target="_blank" rel="noopener">ULV-Turbo Cache for an Instantaneous Performance Boost on Asymmetric Architectures</a></p>
+            <p class="pub-authors">P. -H. Wang; Y. -C. Chien; S. -J. Tsai; X. -Y. Lin; R. Tanjung; Y. -S. Lin; S. -W. Syu; T. -J. Lin; J. -S. Wang; T. -F. Chen</p>
+            <p class="pub-venue">IEEE Transactions on Very Large Scale Integration (VLSI) Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7812737" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2016</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7426799" target="_blank" rel="noopener">Zero-Counting and Adaptive-Latency Cache Using a Voltage-Guardband Breakthrough for Energy-Efficient Operations</a></p>
+            <p class="pub-authors">P. -H. Wang; W. -C. Cheng; Y. -H. Yu; T. -C. Kao; C. -L. Tsai; P. -Y. Chang; T. -J. Lin; J. -S. Wang; T. -F. Chen</p>
+            <p class="pub-venue">IEEE Transactions on Circuits and Systems II: Express Briefs</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7426799" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">3 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2015</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7293684" target="_blank" rel="noopener">A Calibration-Free PVTD-Variation-Tolerant Sensing Scheme for Footless-8T SRAM Designs</a></p>
+            <p class="pub-authors">J. -S. Wang; Y. -C. Chien; F. -Z. Liu; P. -Y. Chang</p>
+            <p class="pub-venue">IEEE Transactions on Multi-Scale Computing Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7293684" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">2 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2015</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/7517050" target="_blank" rel="noopener">Low-cost low-power droop-voltage-aware delay-fault-prevention designs for DVS caches</a></p>
+            <p class="pub-authors">P. -Y. Chou; I. -C. Wu; J. -W. Lin; X. -Y. Lin; T. -F. Chen; T. -J. Lin; J. -S. Wang</p>
+            <p class="pub-venue">2015 IEEE 11th International Conference on ASIC (ASICON)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/7517050" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2014</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6828603" target="_blank" rel="noopener">Adaptive variable-latency cache management for low-voltage caches</a></p>
+            <p class="pub-authors">Yung-Hui Yu; P. -H. Wang; Tien-Fu Chen; Tay-Jyi Lin; Jinn-Shyan Wang</p>
+            <p class="pub-venue">2014 IEEE Faible Tension Faible Consommation</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6828603" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2013</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6673309" target="_blank" rel="noopener">Variation-aware and adaptive-latency accesses for reliable low voltage caches</a></p>
+            <p class="pub-authors">P. -H. Wang; W. -C. Cheng; Y. -H. Yu; T. -C. Kao; C. -L. Tsai; P. -Y. Chang; T. -J. Lin; J. -S. Wang; T. -F. Chen</p>
+            <p class="pub-venue">2013 IFIP/IEEE 21st International Conference on Very Large Scale Integration (VLSI-SoC)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6673309" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">6 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2012</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6407962" target="_blank" rel="noopener">A 4R/2W Register File Design for UDVS Microprocessors in 65-nm CMOS</a></p>
+            <p class="pub-authors">P. -Y. Chang; T. -J. Lin; J. -S. Wang; Y. -H. Yu</p>
+            <p class="pub-venue">IEEE Transactions on Circuits and Systems II: Express Briefs</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6407962" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">11 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2011</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/5967919" target="_blank" rel="noopener">Design of Subthreshold SRAMs for Energy-Efficient Quality-Scalable Video Applications</a></p>
+            <p class="pub-authors">J. -S. Wang; P. -Y. Chang; T. -S. Tang; J. -W. Chen; J. -I. Guo</p>
+            <p class="pub-venue">IEEE Journal on Emerging and Selected Topics in Circuits and Systems</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/5967919" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">23 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2011</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/6157168" target="_blank" rel="noopener">Variation-resilient voltage generation for SRAM weak cell testing</a></p>
+            <p class="pub-authors">Chingwei Yeh; Yan-Nan Liu; Jinn-Shyan Wang; Pei-Yao Chang</p>
+            <p class="pub-venue">2011 9th IEEE International Conference on ASIC</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/6157168" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2009</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4907334" target="_blank" rel="noopener">An Adaptively Dividable Dual-Port BiTCAM for Virus-Detection Processors in Mobile Devices</a></p>
+            <p class="pub-authors">C. -C. Wang; C. -J. Cheng; T. -F. Chen; J. -S. Wang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4907334" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">27 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2009</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/5227070" target="_blank" rel="noopener">No cache-coherence: A single-cycle ring interconnection for multi-core L1-NUCA sharing on 3D chips</a></p>
+            <p class="pub-authors">Shu-Hsuan Chou; Chien-Chih Chen; Chi-Neng Wen; Yi-Chao Chan; Tien-Fu Chen; Chao-Ching Wang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">2009 46th ACM/IEEE Design Automation Conference</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/5227070" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2008</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4444583" target="_blank" rel="noopener">High-Speed and Low-Power Design Techniques for TCAM Macros</a></p>
+            <p class="pub-authors">C. -C. Wang; J. -S. Wang; C. Yeh</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4444583" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">47 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2008</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4523221" target="_blank" rel="noopener">An Adaptively Dividable Dual-Port BiTCAM for Virus-Detection Processors in Mobile Devices</a></p>
+            <p class="pub-authors">C. -C. Wang; C. -J. Cheng; T. -F. Chen; J. -S. Wang</p>
+            <p class="pub-venue">2008 IEEE International Solid-State Circuits Conference - Digest of Technical Papers</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4523221" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">5 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2008</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4815565" target="_blank" rel="noopener">Design trend of energy-efficient CAMs</a></p>
+            <p class="pub-authors">J. -S. Wang; C. -C. Wang; T. -A. Chen</p>
+            <p class="pub-venue">2008 International SoC Design Conference</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4815565" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2007</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4039593" target="_blank" rel="noopener">A 160K Gates/4.5 KB SRAM H.264 Video Decoder for HDTV Applications</a></p>
+            <p class="pub-authors">C. -C. Lin; J. -W. Chen; H. -C. Chang; Y. -C. Yang; Y. -H. O. Yang; M. -C. Tsai; J. -I. Guo; J. -S. Wang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4039593" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">52 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2006</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1624400" target="_blank" rel="noopener">An AND-type match-line scheme for high-performance energy-efficient content addressable memories</a></p>
+            <p class="pub-authors">Hung-Yu Li; Chia-Cheng Chen; Jinn-Shyan Wang; Chingwei Yeh</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1624400" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">42 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2006</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1696094" target="_blank" rel="noopener">TCAM for IP-Address Lookup Using Tree-style AND-type Match Lines and Segmented Search Lines</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Chao-Ching Wang; Chingwei Yeh</p>
+            <p class="pub-venue">2006 IEEE International Solid State Circuits Conference - Digest of Technical Papers</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1696094" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">12 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2006</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4197652" target="_blank" rel="noopener">A High-Performance TCAM Macro with the Folded Architecture for IP Routing Address Lookup</a></p>
+            <p class="pub-authors">C. -C. Wang; J. -S. Wang</p>
+            <p class="pub-venue">2006 IEEE Asian Solid-State Circuits Conference</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4197652" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2005</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/1494070" target="_blank" rel="noopener">An AND-type match-line scheme for energy-efficient content addressable memories</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Hung-Yu Li; Chia-Cheng Chen; Chingwei Yeh</p>
+            <p class="pub-venue">ISSCC. 2005 IEEE International Digest of Technical Papers. Solid-State Circuits Conference, 2005.</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/1494070" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">15 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2005</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/4017647" target="_blank" rel="noopener">The Split-Path AND-type Match-line Scheme for Very High-Speed Content Addressable Memories</a></p>
+            <p class="pub-authors">C. -c. Chen; H. -y. L; J. -s. Wang</p>
+            <p class="pub-venue">2005 IEEE Asian Solid-State Circuits Conference</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/4017647" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">6 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2001</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/953480" target="_blank" rel="noopener">Low-power and high-speed ROM modules for ASIC applications</a></p>
+            <p class="pub-authors">Ching-Rong Chang; Jinn-Shyan Wang; Cheng-Hui Yang</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/953480" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">16 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">2000</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/818929" target="_blank" rel="noopener">Low-power embedded SRAM with the current-mode write technique</a></p>
+            <p class="pub-authors">Jinn-Shyan wang; W. Tseng; Hung-Yu Li</p>
+            <p class="pub-venue">IEEE Journal of Solid-State Circuits</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/818929" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">13 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1999</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/777851" target="_blank" rel="noopener">A new high-speed/low-power dynamic CMOS logic and its application to the design of an AOI-type ROM</a></p>
+            <p class="pub-authors">Ching-Rong Chang; Jinn-Shyan Wang</p>
+            <p class="pub-venue">1999 IEEE International Symposium on Circuits and Systems (ISCAS)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/777851" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">1 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1998</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/722884" target="_blank" rel="noopener">A new current-mode sense amplifier for low-voltage low-power SRAM</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Hong-Yu Lee</p>
+            <p class="pub-venue">Proceedings Eleventh Annual IEEE International ASIC Conference (Cat. No.98TH8372)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/722884" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">12 citations</span>
+            
+          </div>
+        </article>
+        <article class="pub-item">
+          <div class="pub-year">1998</div>
+          <div>
+            <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/708203" target="_blank" rel="noopener">Low-power embedded SRAM macros with current-mode read/write operations</a></p>
+            <p class="pub-authors">Jinn-Shyan Wang; Po-Hui Yang; W. Tseng</p>
+            <p class="pub-venue">Proceedings. 1998 International Symposium on Low Power Electronics and Design (IEEE Cat. No.98TH8379)</p>
+          </div>
+          <div class="pub-meta">
+            <a class="ieee-btn" href="https://ieeexplore.ieee.org/document/708203" target="_blank" rel="noopener">IEEE Xplore &rarr;</a>
+            <span class="cite-badge">4 citations</span>
+            
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 System-on-Chip (SoC) Laboratory, Dept. of Electrical Engineering, National Chung Cheng University, Taiwan.</span>
+      <span>
+        <a href="https://ee.ccu.edu.tw/p/412-1097-670.php?Lang=en" target="_blank" rel="noopener">PI (CCU)</a> &middot;
+        <a href="https://ee.ccu.edu.tw/p/406-1097-83293,r823.php?Lang=en" target="_blank" rel="noopener">Co-PI (CCU)</a> &middot;
+        <a href="publications.html">All 157 IEEE Papers</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
